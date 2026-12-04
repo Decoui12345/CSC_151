@@ -69,6 +69,13 @@ public class TestLoanClass {
 		  // caculate the new myLoanAmount after minus this month's principal
 		  // add the interest paid this month to totalInterest
 		  // increment the month count
+
+		interest = myLoanAmount * myMonthlyInterestRate;
+		principal = myLoanAmount;
+		myLoanAmount -= principal;
+		totalInterest += interest;
+		month++;
+
 	  }
 	  double interestSaved = l.getTotalInterest() - totalInterest;
 	  /*
