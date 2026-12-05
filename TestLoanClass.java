@@ -110,6 +110,14 @@ public class TestLoanClass {
 	  
 	  while (myLoanAmount >= (myMonthlyPayment + extraPay)) {
 		  // to do: section A2 same as section A1
+		interest = myLoanAmount * myMonthlyInterestRate;
+		principal = myMonthlyPayment - interest;
+
+		myLoanAmount -= principal;
+		myLoanAmount -= extraPay;
+		totalInterest += interest;
+		
+		month++;				  
 
 	  }
 	  while (myLoanAmount >= myMonthlyPayment) {
