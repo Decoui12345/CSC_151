@@ -104,7 +104,11 @@ public class TestLoanClass {
 	  }
 	  while (myLoanAmount >= myMonthlyPayment) {
 		  // to do: section B2 same as section B1
-
+		  interest = myLoanAmount * myMonthlyInterestRate;
+		  principal = myMonthlyPayment - interest;
+		  myLoanAmount -= principal;
+		  totalInterest += interest;
+		  month++;
 	  }
 	  if (myLoanAmount < myMonthlyPayment) {
 		  // to do
