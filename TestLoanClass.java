@@ -115,7 +115,7 @@ public class TestLoanClass {
 		  // calculate the new month's interest based on myLoanAmount and myMonthlyInterestRate
 		  // add the interest paid this month to totalInterest
 		  // increment the month count
-		  interest = myLoanAmout * myMonthlyInterestRate;
+		  interest = myLoanAmount * myMonthlyInterestRate;
 		  totalInterest += interest;
 		  month++;
 	  }
